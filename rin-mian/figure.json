@@ -1,0 +1,317 @@
+{
+  "manifest": 2,
+  "api": 2,
+  "id": "rin-mian",
+  "version": "1.2.1",
+  "name": {
+    "zh": "凛与咩咩",
+    "en": "Rin & Mian"
+  },
+  "about": {
+    "zh": "凛是森林古宅的二小姐，月华的妹妹、麻理的姐姐。她有金色双马尾、红宝石色眼睛，穿宽松黄开衫、无袖白高领和红色短裤，怀里抱着白绵羊咩咩。见到最喜欢的主人 Rozx 时，她会像金毛幼犬一样高兴地蹦起来。咩咩也是她的磨牙玩具和枕头。",
+    "en": "Rin is the affectionate middle sister in a forest manor. She has golden twin ponytails, ruby eyes, a sunflower cardigan, a white turtleneck and red shorts. She greets Rozx with puppy-like joy and hugs her sheep plush Mian, her chew toy and pillow."
+  },
+  "entry": "figure.js",
+  "export": "createRin",
+  "thumb": "poses/idle.png",
+  "credits": [
+    {
+      "role": "角色设定与视觉参考",
+      "name": "Rozx 提供"
+    },
+    {
+      "role": "桌宠姿势绘制",
+      "name": "ImageGen"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "neutral",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "平静"
+        ]
+      },
+      "about": {
+        "zh": "站着抱好咩咩，红眼睛看向主人。"
+      },
+      "seconds": 0.9
+    },
+    {
+      "id": "happy",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "开心"
+        ]
+      },
+      "about": {
+        "zh": "抱紧咩咩，闭眼微笑。"
+      },
+      "seconds": 1.4
+    },
+    {
+      "id": "love",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "贴贴"
+        ]
+      },
+      "about": {
+        "zh": "搂着小羊眯起眼睛，冒出爱心。"
+      },
+      "seconds": 1.5
+    },
+    {
+      "id": "shy",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "害羞"
+        ]
+      },
+      "about": {
+        "zh": "抱膝缩进黄色开衫，躲在咩咩后面偷看。"
+      },
+      "seconds": 1.6
+    },
+    {
+      "id": "sad",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "寂寞"
+        ]
+      },
+      "about": {
+        "zh": "坐下把咩咩抱到脸颊旁。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "excited",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "期待"
+        ]
+      },
+      "about": {
+        "zh": "扬起双马尾，开心地抱紧咩咩。"
+      },
+      "seconds": 1.4
+    },
+    {
+      "id": "stand",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "站起来"
+        ]
+      },
+      "about": {
+        "zh": "抱着小羊起身。"
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "walk",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "散步"
+        ]
+      },
+      "about": {
+        "zh": "穿着室内鞋小步走。"
+      },
+      "seconds": 1.6
+    },
+    {
+      "id": "run",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "跑过来"
+        ]
+      },
+      "about": {
+        "zh": "抱着小羊跑向另一侧。"
+      },
+      "seconds": 1.4
+    },
+    {
+      "id": "hop",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "小跳"
+        ]
+      },
+      "about": {
+        "zh": "抱着小羊轻轻跳一下。"
+      },
+      "seconds": 0.7
+    },
+    {
+      "id": "jump",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "跳起来"
+        ]
+      },
+      "about": {
+        "zh": "抱紧咩咩向前跳起，在空中屈起一条腿，然后落回地面。"
+      },
+      "seconds": 1.2
+    },
+    {
+      "id": "spin",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "转圈"
+        ]
+      },
+      "about": {
+        "zh": "金色双马尾跟着身体转起来。"
+      },
+      "seconds": 0.7
+    },
+    {
+      "id": "sit",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "坐下"
+        ]
+      },
+      "about": {
+        "zh": "蜷起双腿，把小羊拢在怀里。"
+      },
+      "seconds": 1.2,
+      "lasting": true
+    },
+    {
+      "id": "sleep",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "睡觉"
+        ]
+      },
+      "about": {
+        "zh": "侧卧蜷起，把脸颊枕在咩咩身上。"
+      },
+      "seconds": 1.6,
+      "lasting": true
+    },
+    {
+      "id": "welcome",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "迎接主人"
+        ]
+      },
+      "about": {
+        "zh": "紧紧抱着咩咩，马尾飞起，连蹦两下欢迎主人。"
+      },
+      "seconds": 1.2
+    },
+    {
+      "id": "chew-mian",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "咬咩咩"
+        ]
+      },
+      "about": {
+        "zh": "眯起双眼，捏着小羊轻轻咬几口羊毛。"
+      },
+      "seconds": 2
+    },
+    {
+      "id": "belly-rub",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "挠肚子"
+        ]
+      },
+      "about": {
+        "zh": "抱着小羊软软地躺下，舒服地闭眼轻晃，发出呼噜声。"
+      },
+      "seconds": 2.4
+    },
+    {
+      "id": "wink",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "眨一只眼"
+        ]
+      },
+      "about": {
+        "zh": "朝主人俏皮地眨一只眼。"
+      },
+      "seconds": 1
+    },
+    {
+      "id": "surprised",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "惊讶"
+        ]
+      },
+      "about": {
+        "zh": "微微张嘴，抬眼看主人。"
+      },
+      "seconds": 1.1
+    },
+    {
+      "id": "sleepy",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "犯困"
+        ]
+      },
+      "about": {
+        "zh": "眼皮垂下来，抱紧咩咩。"
+      },
+      "seconds": 1.5
+    },
+    {
+      "id": "nod",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "点头"
+        ]
+      },
+      "about": {
+        "zh": "轻轻点两下头，发梢跟着晃。"
+      },
+      "seconds": 0.7
+    },
+    {
+      "id": "shake",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "摇头"
+        ]
+      },
+      "about": {
+        "zh": "抱住小羊轻轻摇头，金色马尾随后荡回来。"
+      },
+      "seconds": 0.7
+    }
+  ]
+}
