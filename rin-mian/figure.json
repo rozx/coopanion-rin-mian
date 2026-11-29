@@ -2,14 +2,14 @@
   "manifest": 2,
   "api": 2,
   "id": "rin-mian",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "name": {
     "zh": "凛与咩咩",
     "en": "Rin & Mian"
   },
   "about": {
-    "zh": "凛是森林古宅的二小姐，月华的妹妹、麻理的姐姐。她有金色双马尾、红宝石色眼睛，穿宽松黄开衫、无袖白高领和红色短裤，怀里抱着白绵羊咩咩。见到最喜欢的主人 Rozx 时，她会像金毛幼犬一样高兴地蹦起来。咩咩也是她的磨牙玩具和枕头。",
-    "en": "Rin is the affectionate middle sister in a forest manor. She has golden twin ponytails, ruby eyes, a sunflower cardigan, a white turtleneck and red shorts. She greets Rozx with puppy-like joy and hugs her sheep plush Mian, her chew toy and pillow."
+    "zh": "凛是森林古宅的二小姐，月华的妹妹、麻理的姐姐。她有金色双马尾、红宝石色眼睛，穿宽松黄开衫、无袖白高领和红色短裤，怀里抱着白绵羊咩咩。见到主人时，她会像金毛幼犬一样高兴地蹦起来。咩咩也是她的磨牙玩具和枕头。",
+    "en": "Rin is the affectionate middle sister in a forest manor. She has golden twin ponytails, ruby eyes, a sunflower cardigan, a white turtleneck and red shorts. She greets her companion with puppy-like joy and hugs her sheep plush Mian, her chew toy and pillow."
   },
   "entry": "figure.js",
   "export": "createRin",

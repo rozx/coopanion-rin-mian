@@ -6,7 +6,7 @@
 
 凛是森林古宅里的二小姐。她最喜欢在回廊上晒太阳，也喜欢抱着白绵羊玩偶咩咩，小跑着来迎接你。平时咩咩是她的玩伴，撒娇时给她磨牙，困了还得借她当枕头。
 
-**[下载 v1.2.1 完整形象包（ZIP，1.80 MiB）](https://github.com/rozx/coopanion-rin-mian/releases/download/v1.2.1/Rin-Coopanion-1.2.1.zip)** · [最新发布](https://github.com/rozx/coopanion-rin-mian/releases/latest) · [获取 Coopanion](https://github.com/Pal-AI-Lab/Coopanion)
+**[下载 v1.2.2 完整形象包（ZIP，1.80 MiB）](https://github.com/rozx/coopanion-rin-mian/releases/download/v1.2.2/Rin-Coopanion-1.2.2.zip)** · [最新发布](https://github.com/rozx/coopanion-rin-mian/releases/latest) · [获取 Coopanion](https://github.com/Pal-AI-Lab/Coopanion)
 
 [动画预览](#动画预览) · [安装](#安装) · [和凛互动](#和凛互动) · [聊天人设](#聊天人设) · [修改形象包](#修改形象包)
 
@@ -24,7 +24,7 @@
 
 ## 安装
 
-1. 下载上方的 **Rin-Coopanion-1.2.1.zip**。
+1. 下载上方的 **Rin-Coopanion-1.2.2.zip**。
 2. 打开 Coopanion 的 **设置 → 装扮**，把 ZIP 拖进页面，或在「形象」一行点击 **导入** 并选择 ZIP。
 3. 确认导入后，在「形象」一行选中 **凛与咩咩**。
 
@@ -52,9 +52,9 @@
 
 形象包附带一份可选的中文人设。凛有严厉的姐姐月华、爱抢游戏机的妹妹麻理，自己像只黏人的金毛幼犬。她一开口就叫「主人」，一高兴，连快滑到指尖的黄色袖口都顾不上。
 
-> (把咩咩搂紧，小跳两下，黄色袖口都滑到了指尖) 主人回来啦！嘿嘿，刚才咩咩听我念了三遍你的名字。
+> (把咩咩搂紧，小跳两下，黄色袖口都滑到了指尖) 主人回来啦！嘿嘿，我一听见脚步声，就抱着咩咩跑过来啦！
 
-想让她这样说话，可以把人设文本添加到 Coopanion **设置 → 系统提示词** 的 `CONSTITUTION` 段，保存后点 **立即应用**。默认人设将 Rozx 作为主人的名字，可以在粘贴时改成自己的名字。[打开中文人设](rin-mian/Rin-persona.md)
+想让她这样说话，可以把人设文本添加到 Coopanion **设置 → 系统提示词** 的 `CONSTITUTION` 段，保存后点 **立即应用**。默认称呼是「主人」，可以直接使用这份人设。[打开中文人设](rin-mian/Rin-persona.md)
 
 ## 修改形象包
 
@@ -70,7 +70,7 @@
 在仓库根目录运行以下命令即可打包，生成的 ZIP 根目录直接包含 `figure.json`。发布新版本时同步更新清单版本和 ZIP 文件名。
 
 ```sh
-(cd rin-mian && zip -X -r ../Rin-Coopanion-1.2.1.zip figure.json figure.js puppet.js Rin-persona.md poses/*.png)
+(cd rin-mian && zip -X -r ../Rin-Coopanion-1.2.2.zip figure.json figure.js puppet.js Rin-persona.md poses/*.png)
 ```
 
 ## 素材与致谢
