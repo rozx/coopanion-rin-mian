@@ -1,12 +1,12 @@
-# 凛与咩咩 · RinAvatar
+# 凛与咩咩 · Coopanion 桌宠形象包
 
-凛是住在森林古宅里的二小姐。她扎着金色双马尾，穿着宽松的黄色开衫，走路、小跑、跳起来迎接主人时都抱着白绵羊咩咩。困了，她就把咩咩当枕头。
+凛是住在森林古宅里的二小姐。她会穿着宽松的黄色开衫，抱着白绵羊玩偶咩咩跑过来迎接你。困了，就把脸埋进咩咩的羊毛里睡觉。形象包附带九张透明姿势图和一份可选的中文聊天人设。
 
 ![凛在 Coopanion 中待机、走跑、跳跃和迎接主人的动画](Rin-1.2.1-preview.gif)
 
 ## 安装
 
-1. 在 [GitHub Releases](https://github.com/rozx/RinAvatar/releases/latest) 的 **Assets** 中下载 `Rin-Coopanion-版本号.zip`。
+1. 在[最新发布页](https://github.com/rozx/coopanion-rin-mian/releases/latest)的 **Assets** 中下载 `Rin-Coopanion-版本号.zip`。
 2. 打开 Coopanion 的「设置 → 装扮」，点击形象一行的「导入」，选中下载的 ZIP。
 3. 确认导入后选择「凛与咩咩」。升级时，在替换提示中确认即可。
 
